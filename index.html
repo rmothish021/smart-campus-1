@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Campus & Sustainability Dashboard</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+                <h2>SmartCampus</h2>
+                <span>Sustainability</span>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="sustainability.html" class="nav-link">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Sustainability</span>
+            </a>
+
+            <a href="energy.html" class="nav-link">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Energy</span>
+            </a>
+
+            <a href="waste.html" class="nav-link">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="transport.html" class="nav-link">
+                <i class="fa-solid fa-bus"></i>
+                <span>Smart Transport</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+
+        </nav>
+
+        <!-- User Profile -->
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+                <strong>Campus Admin</strong>
+                <small>Administrator</small>
+            </div>
+
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-content">
+
+        <!-- ================= TOP HEADER ================= -->
+        <header class="top-header">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="page-title">
+                <h1>Smart Campus</h1>
+                <p>Campus sustainability overview</p>
+            </div>
+
+            <div class="header-actions">
+
+                <!-- Search -->
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search..."
+                    >
+                </div>
+
+                <!-- Theme Toggle -->
+                <button class="icon-btn" id="themeToggle" title="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Notification -->
+                <button class="icon-btn">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    <i class="fa-solid fa-leaf"></i>
+                    Smart & Sustainable Campus
+                </span>
+
+                <h2>
+                    Building a
+                    <span>Greener</span>,
+                    Smarter Campus
+                </h2>
+
+                <p>
+                    Monitor campus resources, sustainability goals and
+                    environmental performance in one place.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="dashboard.html" class="btn btn-primary">
+                        <i class="fa-solid fa-chart-line"></i>
+                        View Dashboard
+                    </a>
+
+                    <a href="reports.html" class="btn btn-outline">
+                        <i class="fa-solid fa-file-lines"></i>
+                        Sustainability Report
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <div class="floating-card solar-card">
+                    <i class="fa-solid fa-sun"></i>
+
+                    <div>
+                        <strong>Solar Power</strong>
+                        <span>72% Generated</span>
+                    </div>
+                </div>
+
+                <div class="floating-card carbon-card">
+                    <i class="fa-solid fa-cloud"></i>
+
+                    <div>
+                        <strong>CO₂ Reduced</strong>
+                        <span>2.8 Tons</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATISTICS ================= -->
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">Campus Overview</span>
+                    <h2>Key Performance Indicators</h2>
+                </div>
+
+                <span class="live-status">
+                    <span></span>
+                    Live Data
+                </span>
+            </div>
+
+
+            <div class="stats-grid">
+
+                <!-- Energy -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon energy">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <span class="stat-change down">
+                            ↓ 12%
+                        </span>
+                    </div>
+
+                    <h3 class="counter" data-target="68.4">0</h3>
+
+                    <p>Energy Usage</p>
+
+                    <small>Compared with last month</small>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width:68.4%"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- Water -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon water">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+
+                        <span class="stat-change down">
+                            ↓ 8%
+                        </span>
+                    </div>
+
+                    <h3>
+                        <span class="counter" data-target="42850">0</span>
+                        <small>L</small>
+                    </h3>
+
+                    <p>Water Consumption</p>
+
+                    <small>Compared with last month</small>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width:58%"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- Recycling -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon recycle">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 14%
+                        </span>
+                    </div>
+
+                    <h3>
+                        <span class="counter" data-target="76">0</span>%
+                    </h3>
+
+                    <p>Waste Recycled</p>
+
+                    <small>Campus recycling rate</small>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width:76%"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- CO2 -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon carbon">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 18%
+                        </span>
+                    </div>
+
+                    <h3>
+                        <span class="counter" data-target="2.8">0</span>
+                        <small>Tons</small>
+                    </h3>
+
+                    <p>CO₂ Reduction</p>
+
+                    <small>This month</small>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width:72%"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- Green Score -->
+                <div class="stat-card green-score-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <span class="score-status">
+                            Excellent
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        <span class="counter" data-target="87">0</span>
+                        <small>/100</small>
+                    </h3>
+
+                    <p>Green Score</p>
+
+                    <small>Overall campus sustainability</small>
+
+                    <div class="progress">
+                        <div class="progress-bar" style="width:87%"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= REAL TIME DATA ================= -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">Real-Time Monitoring</span>
+                    <h2>Campus Resource Status</h2>
+                </div>
+
+                <span id="currentDateTime" class="date-time">
+                    Loading...
+                </span>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+                <!-- Electricity -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-plug"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Electricity</h3>
+                        <strong>1,248 kWh</strong>
+                        <span>Current consumption</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot green-dot"></span>
+                        Normal
+                    </div>
+
+                </div>
+
+
+                <!-- Water -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Water Usage</h3>
+                        <strong>3,560 L</strong>
+                        <span>Today's consumption</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot green-dot"></span>
+                        Efficient
+                    </div>
+
+                </div>
+
+
+                <!-- Solar -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Solar Power</h3>
+                        <strong>842 kWh</strong>
+                        <span>Generated today</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot green-dot"></span>
+                        Active
+                    </div>
+
+                </div>
+
+
+                <!-- Waste -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Waste Collected</h3>
+                        <strong>326 kg</strong>
+                        <span>Collected today</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot yellow-dot"></span>
+                        Monitoring
+                    </div>
+
+                </div>
+
+
+                <!-- Temperature -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-temperature-half"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Temperature</h3>
+                        <strong>28°C</strong>
+                        <span>Campus average</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot green-dot"></span>
+                        Comfortable
+                    </div>
+
+                </div>
+
+
+                <!-- Air Quality -->
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+
+                    <div class="resource-info">
+                        <h3>Air Quality</h3>
+                        <strong>Good</strong>
+                        <span>AQI: 42</span>
+                    </div>
+
+                    <div class="resource-status">
+                        <span class="status-dot green-dot"></span>
+                        Healthy
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CHART SECTION ================= -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">Analytics</span>
+                    <h2>Campus Performance</h2>
+                </div>
+
+                <a href="dashboard.html" class="view-link">
+                    View Details
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+                <!-- Energy Chart -->
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Weekly Energy Consumption</h3>
+                            <p>Energy usage in kWh</p>
+                        </div>
+
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="energyChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <!-- Sustainability -->
+                <div class="chart-card sustainability-card">
+
+                    <div class="chart-header">
+
+                        <div>
+                            <h3>Green Performance</h3>
+                            <p>Overall sustainability score</p>
+                        </div>
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                    </div>
+
+                    <div class="score-circle">
+
+                        <div>
+                            <strong>87</strong>
+                            <span>/100</span>
+                        </div>
+
+                    </div>
+
+                    <div class="score-details">
+
+                        <div>
+                            <span class="dot"></span>
+                            Excellent
+                        </div>
+
+                        <div>
+                            <span class="dot"></span>
+                            Target: 90
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SUSTAINABILITY GOALS ================= -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">Our Mission</span>
+                    <h2>Sustainability Goals</h2>
+                </div>
+
+                <a href="sustainability.html" class="view-link">
+                    View All
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+                <!-- Renewable Energy -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+
+                    <h3>Renewable Energy</h3>
+
+                    <p>Increase clean energy usage across campus.</p>
+
+                    <div class="goal-progress">
+                        <div>
+                            <span>72%</span>
+                            <span>80% Target</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width:90%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Water -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+
+                    <h3>Water Conservation</h3>
+
+                    <p>Reduce water consumption through smart monitoring.</p>
+
+                    <div class="goal-progress">
+
+                        <div>
+                            <span>68%</span>
+                            <span>75% Target</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width:91%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Waste -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-recycle"></i>
+                    </div>
+
+                    <h3>Zero Waste</h3>
+
+                    <p>Improve recycling and reduce landfill waste.</p>
+
+                    <div class="goal-progress">
+
+                        <div>
+                            <span>76%</span>
+                            <span>90% Target</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width:84%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Transport -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-bicycle"></i>
+                    </div>
+
+                    <h3>Green Transport</h3>
+
+                    <p>Promote bicycles, EVs and public transport.</p>
+
+                    <div class="goal-progress">
+
+                        <div>
+                            <span>64%</span>
+                            <span>80% Target</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width:80%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+
+            <div>
+                <strong>
+                    <i class="fa-solid fa-leaf"></i>
+                    SmartCampus
+                </strong>
+
+                <p>
+                    Building a greener and smarter future.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="about.html">About</a>
+                <a href="reports.html">Reports</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Smart Campus Sustainability Dashboard
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ================= TOAST NOTIFICATION ================= -->
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <div>
+            <strong>Success</strong>
+            <p>Action completed successfully.</p>
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

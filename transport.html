@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Transport | Smart Campus</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+                <h2>SmartCampus</h2>
+                <span>Sustainability</span>
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="dashboard.html" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="sustainability.html" class="nav-link">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Sustainability</span>
+            </a>
+
+            <a href="energy.html" class="nav-link">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Energy</span>
+            </a>
+
+            <a href="waste.html" class="nav-link">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="transport.html" class="nav-link active">
+                <i class="fa-solid fa-bus"></i>
+                <span>Smart Transport</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+
+        </nav>
+
+
+        <!-- Profile -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+                <strong>Campus Admin</strong>
+                <small>Administrator</small>
+            </div>
+
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="top-header">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <div class="page-title">
+
+                <h1>Smart Transport</h1>
+
+                <p>
+                    Sustainable and intelligent campus mobility
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search transport...">
+
+                </div>
+
+
+                <button
+                    class="icon-btn"
+                    id="themeToggle"
+                    title="Toggle theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-bus"></i>
+
+                    Smart Mobility
+
+                </span>
+
+
+                <h2>
+
+                    Move Smarter,
+                    <span>Travel Greener</span>
+
+                </h2>
+
+
+                <p>
+
+                    Connect students and staff with cleaner,
+                    safer and more efficient transportation
+                    across the campus.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#transport-status"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        View Transport Status
+
+                    </a>
+
+
+                    <a
+                        href="sustainability.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        Sustainability
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-bus"></i>
+
+                </div>
+
+
+                <div class="floating-card solar-card">
+
+                    <i class="fa-solid fa-bicycle"></i>
+
+                    <div>
+
+                        <strong>Green Mobility</strong>
+
+                        <span>64% Sustainable Trips</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-card carbon-card">
+
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+
+                    <div>
+
+                        <strong>CO₂ Saved</strong>
+
+                        <span>1.9 Tons This Month</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRANSPORT STATISTICS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Mobility Monitoring
+                    </span>
+
+                    <h2>
+                        Campus Transport Overview
+                    </h2>
+
+                </div>
+
+
+                <span class="live-status">
+
+                    <span></span>
+
+                    Live Status
+
+                </span>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+
+                <!-- Electric Buses -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon energy">
+
+                            <i class="fa-solid fa-bus"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 12%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="12">
+
+                            0
+
+                        </span>
+
+                    </h3>
+
+
+                    <p>
+                        Electric Buses
+                    </p>
+
+
+                    <small>
+                        Active campus buses
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:80%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Bicycle -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon green">
+
+                            <i class="fa-solid fa-bicycle"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 18%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="486">
+
+                            0
+
+                        </span>
+
+                    </h3>
+
+
+                    <p>
+                        Bicycle Trips
+                    </p>
+
+
+                    <small>
+                        Trips recorded today
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:72%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EV Stations -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon water">
+
+                            <i class="fa-solid fa-charging-station"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 10%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="24">
+
+                            0
+
+                        </span>
+
+                    </h3>
+
+
+                    <p>
+                        EV Charging Stations
+                    </p>
+
+
+                    <small>
+                        Available across campus
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:80%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CO2 -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon carbon">
+
+                            <i class="fa-solid fa-cloud"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 16%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="1.9">
+
+                            0
+
+                        </span>
+
+                        <small>Tons</small>
+
+                    </h3>
+
+
+                    <p>
+                        CO₂ Saved
+                    </p>
+
+
+                    <small>
+                        Through sustainable transport
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:76%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRANSPORT STATUS ================= -->
+
+        <section class="section" id="transport-status">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Live Transport
+                    </span>
+
+                    <h2>
+                        Campus Transport Status
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+
+                <!-- Bus -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-bus"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Electric Bus Route 01
+                        </h3>
+
+                        <strong>
+                            On Route
+                        </strong>
+
+                        <span>
+                            Main Gate → Academic Block
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Active
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Bus 2 -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-bus-simple"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Electric Bus Route 02
+                        </h3>
+
+                        <strong>
+                            5 min
+                        </strong>
+
+                        <span>
+                            Next bus arrival
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        On Time
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EV Charging -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-charging-station"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            EV Charging
+                        </h3>
+
+                        <strong>
+                            18 / 24
+                        </strong>
+
+                        <span>
+                            Charging stations available
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Available
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Parking -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-square-parking"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Smart Parking
+                        </h3>
+
+                        <strong>
+                            142
+                        </strong>
+
+                        <span>
+                            Parking spaces available
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Available
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRANSPORT OPTIONS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Green Mobility
+                    </span>
+
+                    <h2>
+                        Sustainable Transport Options
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <!-- Electric Bus -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-bus"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Electric Buses
+                    </h3>
+
+
+                    <p>
+                        Zero-emission campus buses provide
+                        clean and convenient transportation.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>80%</span>
+
+                            <span>Fleet Electrified</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:80%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        On Track
+                    </span>
+
+                </div>
+
+
+
+                <!-- Cycling -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-bicycle"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Bicycle Sharing
+                    </h3>
+
+
+                    <p>
+                        Shared bicycles encourage healthy and
+                        environmentally friendly campus travel.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>72%</span>
+
+                            <span>Usage Target</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:72%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Growing
+                    </span>
+
+                </div>
+
+
+
+                <!-- EV Charging -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-charging-station"></i>
+
+                    </div>
+
+
+                    <h3>
+                        EV Charging
+                    </h3>
+
+
+                    <p>
+                        Smart charging stations support
+                        electric vehicles across campus.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>80%</span>
+
+                            <span>Station Coverage</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:80%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Active
+                    </span>
+
+                </div>
+
+
+
+                <!-- Walking -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-person-walking"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Walking Zones
+                    </h3>
+
+
+                    <p>
+                        Pedestrian-friendly pathways encourage
+                        walking between campus buildings.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>91%</span>
+
+                            <span>Campus Coverage</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:91%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Excellent
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRANSPORT ANALYTICS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Mobility Analytics
+                    </span>
+
+                    <h2>
+                        Transport Performance
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+
+                <!-- Trips Chart -->
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Weekly Sustainable Trips
+                            </h3>
+
+                            <p>
+                                Green transport usage
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-bicycle"></i>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="transportChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Transport Score -->
+
+                <div class="chart-card sustainability-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Green Mobility Score
+                            </h3>
+
+                            <p>
+                                Campus transportation performance
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                    </div>
+
+
+                    <div class="score-circle">
+
+                        <div>
+
+                            <strong>
+                                82
+                            </strong>
+
+                            <span>
+                                /100
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="score-details">
+
+                        <div>
+
+                            <span class="dot"></span>
+
+                            Very Good
+
+                        </div>
+
+
+                        <div>
+
+                            <span class="dot"></span>
+
+                            Target: 90
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PARKING ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Smart Parking
+                    </span>
+
+                    <h2>
+                        Parking Availability
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <!-- Zone A -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-square-parking"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Parking Zone A
+                    </h3>
+
+
+                    <p>
+                        Main academic building parking area.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>68%</span>
+
+                            <span>Occupancy</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:68%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        48 Spaces Free
+                    </span>
+
+                </div>
+
+
+
+                <!-- Zone B -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-square-parking"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Parking Zone B
+                    </h3>
+
+
+                    <p>
+                        Student parking and bicycle area.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>54%</span>
+
+                            <span>Occupancy</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:54%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        72 Spaces Free
+                    </span>
+
+                </div>
+
+
+
+                <!-- EV Parking -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-charging-station"></i>
+
+                    </div>
+
+
+                    <h3>
+                        EV Parking
+                    </h3>
+
+
+                    <p>
+                        Dedicated parking spaces with EV
+                        charging facilities.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>38%</span>
+
+                            <span>Occupancy</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:38%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        18 Spaces Free
+                    </span>
+
+                </div>
+
+
+
+                <!-- Bicycle -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-bicycle"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Bicycle Parking
+                    </h3>
+
+
+                    <p>
+                        Secure bicycle parking available
+                        near major campus buildings.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>61%</span>
+
+                            <span>Occupancy</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:61%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        34 Spaces Free
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    Green Mobility
+
+                </span>
+
+
+                <h2>
+
+                    Choose Cleaner,
+                    <span>Smarter Travel</span>
+
+                </h2>
+
+
+                <p>
+
+                    Walk, cycle, use public transport or
+                    electric vehicles and help our campus
+                    reduce carbon emissions.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="sustainability.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-seedling"></i>
+
+                        Sustainability Goals
+
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        Contact Transport Team
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-bicycle"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div>
+
+                <strong>
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    SmartCampus
+
+                </strong>
+
+
+                <p>
+                    Building a greener and smarter future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="sustainability.html">
+                    Sustainability
+                </a>
+
+                <a href="energy.html">
+                    Energy
+                </a>
+
+                <a href="waste.html">
+                    Waste
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+
+                © 2026 Smart Campus Sustainability Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <div>
+
+            <strong>
+                Success
+            </strong>
+
+            <p>
+                Action completed successfully.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

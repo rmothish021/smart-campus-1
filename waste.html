@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Waste Management | Smart Campus</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+                <h2>SmartCampus</h2>
+                <span>Sustainability</span>
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="dashboard.html" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="sustainability.html" class="nav-link">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Sustainability</span>
+            </a>
+
+            <a href="energy.html" class="nav-link">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Energy</span>
+            </a>
+
+            <a href="waste.html" class="nav-link active">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="transport.html" class="nav-link">
+                <i class="fa-solid fa-bus"></i>
+                <span>Smart Transport</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+
+        </nav>
+
+
+        <!-- Profile -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+                <strong>Campus Admin</strong>
+                <small>Administrator</small>
+            </div>
+
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="top-header">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <div class="page-title">
+
+                <h1>Waste Management</h1>
+
+                <p>
+                    Smart monitoring for a cleaner campus
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search...">
+
+                </div>
+
+
+                <button
+                    class="icon-btn"
+                    id="themeToggle"
+                    title="Toggle theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-recycle"></i>
+
+                    Smart Waste Management
+
+                </span>
+
+
+                <h2>
+
+                    Building a
+                    <span>Zero-Waste</span>
+                    Campus
+
+                </h2>
+
+
+                <p>
+
+                    Monitor waste collection, recycling and
+                    resource recovery to create a cleaner
+                    and more sustainable campus.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="reports.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        Waste Report
+
+                    </a>
+
+
+                    <a
+                        href="sustainability.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        Sustainability
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-recycle"></i>
+
+                </div>
+
+
+                <div class="floating-card solar-card">
+
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+
+                    <div>
+
+                        <strong>Recycling Rate</strong>
+
+                        <span>76% This Month</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-card carbon-card">
+
+                    <i class="fa-solid fa-trash-can-arrow-up"></i>
+
+                    <div>
+
+                        <strong>Waste Recovered</strong>
+
+                        <span>248 kg Today</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WASTE STATISTICS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Waste Monitoring
+                    </span>
+
+                    <h2>
+                        Campus Waste Overview
+                    </h2>
+
+                </div>
+
+
+                <span class="live-status">
+
+                    <span></span>
+
+                    Live Monitoring
+
+                </span>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+
+                <!-- Total Waste -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon recycle">
+
+                            <i class="fa-solid fa-trash-can"></i>
+
+                        </div>
+
+                        <span class="stat-change down">
+                            ↓ 11%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="326">
+
+                            0
+
+                        </span>
+
+                        <small>kg</small>
+
+                    </h3>
+
+
+                    <p>
+                        Waste Collected
+                    </p>
+
+
+                    <small>
+                        Collected today
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:65%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Recycled -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon green">
+
+                            <i class="fa-solid fa-recycle"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 14%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="76">
+
+                            0
+
+                        </span>%
+
+                    </h3>
+
+
+                    <p>
+                        Recycling Rate
+                    </p>
+
+
+                    <small>
+                        Waste successfully recycled
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:76%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Organic -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon water">
+
+                            <i class="fa-solid fa-leaf"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 9%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="142">
+
+                            0
+
+                        </span>
+
+                        <small>kg</small>
+
+                    </h3>
+
+
+                    <p>
+                        Organic Waste
+                    </p>
+
+
+                    <small>
+                        Collected today
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:72%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- E-Waste -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon carbon">
+
+                            <i class="fa-solid fa-microchip"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 6%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="38">
+
+                            0
+
+                        </span>
+
+                        <small>kg</small>
+
+                    </h3>
+
+
+                    <p>
+                        E-Waste Recovered
+                    </p>
+
+
+                    <small>
+                        Recycled electronics
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:58%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WASTE CATEGORIES ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Waste Categories
+                    </span>
+
+                    <h2>
+                        Waste Collection
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <!-- Organic -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Organic Waste
+                    </h3>
+
+
+                    <p>
+                        Food waste, garden waste and
+                        biodegradable materials.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>142 kg</span>
+
+                            <span>82% Recycled</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:82%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Composting
+                    </span>
+
+                </div>
+
+
+
+                <!-- Plastic -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-bottle-water"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Plastic
+                    </h3>
+
+
+                    <p>
+                        Plastic bottles, containers and
+                        packaging materials.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>68 kg</span>
+
+                            <span>74% Recycled</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:74%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Recycling
+                    </span>
+
+                </div>
+
+
+
+                <!-- Paper -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Paper
+                    </h3>
+
+
+                    <p>
+                        Used paper, cardboard and
+                        printed materials.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>54 kg</span>
+
+                            <span>88% Recycled</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:88%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Excellent
+                    </span>
+
+                </div>
+
+
+
+                <!-- E-Waste -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-microchip"></i>
+
+                    </div>
+
+
+                    <h3>
+                        E-Waste
+                    </h3>
+
+
+                    <p>
+                        Electronic devices, batteries and
+                        computer components.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>38 kg</span>
+
+                            <span>63% Recovered</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:63%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Monitoring
+                    </span>
+
+                </div>
+
+
+
+                <!-- Metal -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-cubes"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Metal
+                    </h3>
+
+
+                    <p>
+                        Aluminium cans, steel and other
+                        recyclable metals.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>24 kg</span>
+
+                            <span>91% Recycled</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:91%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Excellent
+                    </span>
+
+                </div>
+
+
+
+                <!-- Glass -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-wine-bottle"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Glass
+                    </h3>
+
+
+                    <p>
+                        Glass bottles, containers and
+                        reusable glass materials.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>18 kg</span>
+
+                            <span>86% Recycled</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:86%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <span class="goal-status">
+                        Excellent
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SMART BINS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        IoT Monitoring
+                    </span>
+
+                    <h2>
+                        Smart Waste Bins
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+
+                <!-- Bin 01 -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-trash-can"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Main Block
+                        </h3>
+
+                        <strong>
+                            72%
+                        </strong>
+
+                        <span>
+                            Bin capacity
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Normal
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Bin 02 -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-trash-can"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Library
+                        </h3>
+
+                        <strong>
+                            48%
+                        </strong>
+
+                        <span>
+                            Bin capacity
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Normal
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Bin 03 -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-trash-can"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Cafeteria
+                        </h3>
+
+                        <strong>
+                            91%
+                        </strong>
+
+                        <span>
+                            Bin capacity
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot yellow-dot"></span>
+
+                        Collection Soon
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Bin 04 -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-trash-can"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Hostel Block
+                        </h3>
+
+                        <strong>
+                            65%
+                        </strong>
+
+                        <span>
+                            Bin capacity
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Normal
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WASTE ANALYTICS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Waste Analytics
+                    </span>
+
+                    <h2>
+                        Recycling Performance
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+
+                <!-- Recycling Chart -->
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Weekly Waste Collection
+                            </h3>
+
+                            <p>
+                                Waste collected in kilograms
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-recycle"></i>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="wasteChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Recycling Score -->
+
+                <div class="chart-card sustainability-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Recycling Score
+                            </h3>
+
+                            <p>
+                                Overall campus recycling performance
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                    </div>
+
+
+                    <div class="score-circle">
+
+                        <div>
+
+                            <strong>
+                                76
+                            </strong>
+
+                            <span>
+                                /100
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="score-details">
+
+                        <div>
+
+                            <span class="dot"></span>
+
+                            Good Performance
+
+                        </div>
+
+
+                        <div>
+
+                            <span class="dot"></span>
+
+                            Target: 90
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WASTE ACTIONS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Smart Waste
+                    </span>
+
+                    <h2>
+                        Waste Reduction Initiatives
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-ban"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Reduce Single-Use Plastic
+                    </h3>
+
+
+                    <p>
+                        Encourage reusable bottles,
+                        containers and bags across campus.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>78%</span>
+
+                            <span>Progress</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:78%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-seedling"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Composting
+                    </h3>
+
+
+                    <p>
+                        Convert organic food and garden
+                        waste into useful compost.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>82%</span>
+
+                            <span>Progress</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:82%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-recycle"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Recycling Awareness
+                    </h3>
+
+
+                    <p>
+                        Educate students and staff about
+                        correct waste segregation.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>88%</span>
+
+                            <span>Participation</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:88%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-truck"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Smart Collection
+                    </h3>
+
+
+                    <p>
+                        IoT-enabled bins help optimize
+                        waste collection routes.
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>71%</span>
+
+                            <span>Coverage</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:71%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    Waste Less • Recycle More
+
+                </span>
+
+
+                <h2>
+
+                    Let's Make Our Campus
+                    <span>Zero Waste</span>
+
+                </h2>
+
+
+                <p>
+
+                    Small actions such as waste segregation,
+                    recycling and reducing plastic can create
+                    a major environmental impact.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="reports.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        View Waste Reports
+
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        Contact Waste Team
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-recycle"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div>
+
+                <strong>
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    SmartCampus
+
+                </strong>
+
+
+                <p>
+                    Building a greener and smarter future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="sustainability.html">
+                    Sustainability
+                </a>
+
+                <a href="energy.html">
+                    Energy
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+
+                © 2026 Smart Campus Sustainability Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <div>
+
+            <strong>
+                Success
+            </strong>
+
+            <p>
+                Action completed successfully.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

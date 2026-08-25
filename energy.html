@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Energy | Smart Campus</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+                <h2>SmartCampus</h2>
+                <span>Sustainability</span>
+            </div>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="nav-link">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="dashboard.html" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="sustainability.html" class="nav-link">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Sustainability</span>
+            </a>
+
+            <a href="energy.html" class="nav-link active">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Energy</span>
+            </a>
+
+            <a href="waste.html" class="nav-link">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="transport.html" class="nav-link">
+                <i class="fa-solid fa-bus"></i>
+                <span>Smart Transport</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="contact.html" class="nav-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+
+        </nav>
+
+
+        <!-- Profile -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+                <strong>Campus Admin</strong>
+                <small>Administrator</small>
+            </div>
+
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="top-header">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+            <div class="page-title">
+
+                <h1>Smart Energy</h1>
+
+                <p>
+                    Monitor and optimize campus energy usage
+                </p>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search...">
+
+                </div>
+
+
+                <button
+                    class="icon-btn"
+                    id="themeToggle"
+                    title="Toggle theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Smart Energy Management
+
+                </span>
+
+
+                <h2>
+
+                    Powering a
+                    <span>Smarter</span>
+                    Campus
+
+                </h2>
+
+
+                <p>
+
+                    Monitor electricity consumption, solar generation
+                    and energy efficiency in real time.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="reports.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        Energy Report
+
+                    </a>
+
+
+                    <a
+                        href="sustainability.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-leaf"></i>
+
+                        Sustainability
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+
+                <div class="floating-card solar-card">
+
+                    <i class="fa-solid fa-solar-panel"></i>
+
+                    <div>
+
+                        <strong>Solar Generation</strong>
+
+                        <span>842 kWh Today</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-card carbon-card">
+
+                    <i class="fa-solid fa-arrow-trend-down"></i>
+
+                    <div>
+
+                        <strong>Energy Saved</strong>
+
+                        <span>18% This Month</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ENERGY STATISTICS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Energy Monitoring
+                    </span>
+
+                    <h2>
+                        Current Energy Performance
+                    </h2>
+
+                </div>
+
+
+                <span class="live-status">
+
+                    <span></span>
+
+                    Live Data
+
+                </span>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+
+                <!-- Electricity Usage -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon energy">
+
+                            <i class="fa-solid fa-bolt"></i>
+
+                        </div>
+
+                        <span class="stat-change down">
+                            ↓ 12%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="1248">
+
+                            0
+
+                        </span>
+
+                        <small>kWh</small>
+
+                    </h3>
+
+
+                    <p>
+                        Current Electricity Usage
+                    </p>
+
+
+                    <small>
+                        Today's consumption
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:68%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Solar -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon green">
+
+                            <i class="fa-solid fa-solar-panel"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 21%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="842">
+
+                            0
+
+                        </span>
+
+                        <small>kWh</small>
+
+                    </h3>
+
+
+                    <p>
+                        Solar Power Generated
+                    </p>
+
+
+                    <small>
+                        Clean energy today
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:82%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Energy Saved -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon recycle">
+
+                            <i class="fa-solid fa-leaf"></i>
+
+                        </div>
+
+                        <span class="stat-change up">
+                            ↑ 18%
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="18">
+
+                            0
+
+                        </span>%
+
+                    </h3>
+
+
+                    <p>
+                        Energy Saved
+                    </p>
+
+
+                    <small>
+                        Compared with last month
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:72%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Efficiency -->
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon water">
+
+                            <i class="fa-solid fa-gauge-high"></i>
+
+                        </div>
+
+                        <span class="score-status">
+                            Excellent
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+
+                        <span
+                            class="counter"
+                            data-target="91">
+
+                            0
+
+                        </span>/100
+
+                    </h3>
+
+
+                    <p>
+                        Energy Efficiency Score
+                    </p>
+
+
+                    <small>
+                        Campus performance
+                    </small>
+
+
+                    <div class="progress">
+
+                        <div
+                            class="progress-bar"
+                            style="width:91%">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ENERGY SOURCES ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Energy Sources
+                    </span>
+
+                    <h2>
+                        Campus Power Sources
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+
+                <!-- Solar -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-solar-panel"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Solar Energy
+                        </h3>
+
+                        <strong>
+                            842 kWh
+                        </strong>
+
+                        <span>
+                            Renewable energy generated today
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Active
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Grid -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-tower-broadcast"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Power Grid
+                        </h3>
+
+                        <strong>
+                            406 kWh
+                        </strong>
+
+                        <span>
+                            Electricity supplied by grid
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Stable
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Backup -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-battery-full"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Energy Storage
+                        </h3>
+
+                        <strong>
+                            78%
+                        </strong>
+
+                        <span>
+                            Battery storage level
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Ready
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Smart Lighting -->
+
+                <div class="resource-card">
+
+                    <div class="resource-icon">
+
+                        <i class="fa-solid fa-lightbulb"></i>
+
+                    </div>
+
+
+                    <div class="resource-info">
+
+                        <h3>
+                            Smart Lighting
+                        </h3>
+
+                        <strong>
+                            86%
+                        </strong>
+
+                        <span>
+                            Energy-efficient lighting coverage
+                        </span>
+
+                    </div>
+
+
+                    <div class="resource-status">
+
+                        <span class="status-dot green-dot"></span>
+
+                        Optimized
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ENERGY CHART ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Energy Analytics
+                    </span>
+
+                    <h2>
+                        Energy Consumption Trends
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="analytics-grid">
+
+
+                <!-- Energy Chart -->
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Weekly Energy Consumption
+                            </h3>
+
+                            <p>
+                                Electricity usage in kWh
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="energyChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Solar Chart -->
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <h3>
+                                Solar Energy Generation
+                            </h3>
+
+                            <p>
+                                Renewable energy production
+                            </p>
+
+                        </div>
+
+
+                        <i class="fa-solid fa-sun"></i>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="solarChart"></canvas>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ENERGY SAVING TIPS ================= -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        Smart Energy
+                    </span>
+
+                    <h2>
+                        Energy Saving Initiatives
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <!-- Smart Lighting -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-lightbulb"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Smart Lighting
+                    </h3>
+
+
+                    <p>
+
+                        Automated lighting systems reduce
+                        unnecessary electricity consumption.
+
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>86%</span>
+
+                            <span>Coverage</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:86%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Solar Panels -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-solar-panel"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Solar Panels
+                    </h3>
+
+
+                    <p>
+
+                        Campus rooftops generate clean renewable
+                        electricity using solar panels.
+
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>72%</span>
+
+                            <span>Energy Target</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:90%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Smart Buildings -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-building"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Smart Buildings
+                    </h3>
+
+
+                    <p>
+
+                        Sensors monitor temperature, lighting
+                        and electricity usage automatically.
+
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>78%</span>
+
+                            <span>Smart Coverage</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:78%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Energy Awareness -->
+
+                <div class="goal-card">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-people-group"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Energy Awareness
+                    </h3>
+
+
+                    <p>
+
+                        Students and staff participate in
+                        campus energy-saving programs.
+
+                    </p>
+
+
+                    <div class="goal-progress">
+
+                        <div>
+
+                            <span>74%</span>
+
+                            <span>Participation</span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                class="progress-bar"
+                                style="width:74%">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    Save Energy • Save Future
+
+                </span>
+
+
+                <h2>
+
+                    Every Unit of Energy
+                    <span>Matters</span>
+
+                </h2>
+
+
+                <p>
+
+                    Smart energy management helps our campus
+                    reduce costs, lower emissions and build
+                    a sustainable future.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="reports.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        View Energy Reports
+
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="btn btn-outline">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        Contact Energy Team
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="eco-circle">
+
+                    <i class="fa-solid fa-solar-panel"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div>
+
+                <strong>
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    SmartCampus
+
+                </strong>
+
+
+                <p>
+                    Building a greener and smarter future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="sustainability.html">
+                    Sustainability
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+
+                © 2026 Smart Campus Sustainability Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <div>
+
+            <strong>
+                Success
+            </strong>
+
+            <p>
+                Action completed successfully.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
